@@ -1,0 +1,10 @@
+ipykernel==7.2.0
+matplotlib==3.10.9
+openpyxl==3.1.5
+pip==26.0.1
+plotly==6.7.0
+pmdarima==2.1.1
+scikit-learn==1.8.0
+statsmodels==0.14.6
+tensorflow==2.21.0
+tqdm==4.67.3
